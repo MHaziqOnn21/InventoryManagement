@@ -36,9 +36,10 @@
    create -n myenv
    conda activate myenv
 
-3. **Install django**
+3. **Install django and Pillow**
    ```bash
    pip install django
+   pip install Pillow
 
 4. **Run the development server**
    ```bash
